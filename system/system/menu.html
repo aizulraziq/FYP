@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food and Drink Menu</title>
+    <link rel="stylesheet" href="stylemenu.css">
+</head>
+<body>
+   
+
+    <nav class="navbar">
+        <ul>
+            <li><button onclick="scrollToSection('food')">Food</button></li>
+            <li><button onclick="scrollToSection('drinks')">Drinks</button></li>
+        </ul>
+    </nav>
+
+    <section id="food">
+        <h2>Food</h2>
+        <div class="menu">
+            <div class="item">
+                <div id="videoModal" class="modal">
+                    <button class="close" onclick="closeModal()">&times;</button>
+                    <video autoplay loop id="videoPlayer">
+                        <source src="" type="video/nasikukus.mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <img src="picture/nasikukus.jpeg" alt="nasikukus" onclick="openModal('video/nasikukus.mp4')">
+                <p>Nasi Kukus</p>
+                <p>RM7.00</p>
+                <button>Add</button>
+                
+        </video>
+            </div>
+            <div class="item">
+                <div id="videoModal" class="modal">
+        <button class="close" onclick="closeModal()">&times;</button>
+        <video autoplay loop id="videoPlayer">
+            <source src="" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+                <img src="picture/nasikerabu.jpeg" alt="nasikerabu" onclick="openModal()">
+                <p>Nasi Kerabu</p>
+                <p>RM8.00</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/cc.jpeg" alt="chickenchop" onclick="openModal()">
+                <p>Chicken Chop</p>
+                <p>RM12.00</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/meatball.jpeg" alt="meatball" onclick="openModal()">
+                <p>Meatball</p>
+                <p>RM8.00</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/lekor.jpeg" alt="lekor" onclick="openModal()">
+                <p>Keropok Lekor</p>
+                <p>RM5.00</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/meecelup.jpeg" alt="meecelup" onclick="openModal()">
+                <p>Mee Celup</p>
+                <p>RM7.00</p>
+                <button>Add</button>
+            </div>
+           
+        </div>
+    </section>
+
+    <section id="drinks">
+        <h2>Drinks</h2>
+        <div class="menu">
+            <div class="item">
+                <img src="picture/milo ais.jpg" alt="miloais" onclick="openModal()">
+                <p>Milo Ais</p>
+                <p>RM3.50</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/horlick ais.jpg" alt="horlickais" onclick="openModal()">
+                <p>Horlick Ais</p>
+                <p>RM3.50</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/nescafe.jpg" alt="nescafeais" onclick="openModal()">
+                <p>Nescafe Ais</p>
+                <p>RM3.50</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/teh ais.jpg" alt="tehais" onclick="openModal()">
+                <p>Teh Ais</p>
+                <p>RM3.00</p>
+                <button>Add</button>
+            </div>
+            <div class="item">
+                <img src="picture/teh o ais.jpg" alt="tehoais" onclick="openModal()">
+                <p>Teh O Ais</p>
+                <p>RM2.00</p>
+                <button>Add</button>
+            </div>
+            <!-- Add more drink items here -->
+        </div>
+    </section>
+
+    <footer class="footer">
+        <button class="view-order">View Order</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
